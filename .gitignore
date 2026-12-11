@@ -1,0 +1,10 @@
+node_modules/
+.cache/
+dist/
+.env
+.env.*
+!.env.example
+*.local
+.DS_Store
+Thumbs.db
+/PERSONALREADME.md

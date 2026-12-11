@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#1b1b1f" />
+    <meta name="description" content="Gabriel Alves — Computer Science graduate from UCF. Explore my experience and personal projects in backend engineering, AWS infrastructure, CI/CD, and Python development." />
+    <meta property="og:title" content="Gabriel Alves · Software Engineer" />
+    <meta property="og:description" content="Backend development, cloud infrastructure, and software built with care. Explore my experience and projects." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <title>Gabriel Alves · Software Engineer</title>
+    <script>
+      // Apply the theme before rendering to prevent a flash of the wrong colors.
+      (() => {
+        let savedTheme;
+        try { savedTheme = localStorage.getItem('portfolio-theme'); } catch { /* Storage may be unavailable. */ }
+        const systemTheme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        const theme = ['light', 'dark'].includes(savedTheme) ? savedTheme : systemTheme;
+        document.documentElement.dataset.theme = theme;
+        document.documentElement.style.colorScheme = theme;
+        document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#1b1b1f' : '#ffffff';
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>This portfolio uses JavaScript. You can still <a href="./resume.pdf" target="_blank" rel="noopener noreferrer">view my résumé (opens in a new tab)</a> or <a href="mailto:galves3532@gmail.com">email me</a>.</noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
