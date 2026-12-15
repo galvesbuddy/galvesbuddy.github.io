@@ -4,7 +4,7 @@ export const profile = {
   name: 'Gabriel Alves',
   email: 'galves3532@gmail.com',
   github: 'https://github.com/galvesbuddy',
-  linkedin: 'https://www.linkedin.com/in/gabriel-alves-246058337/',
+  linkedin: 'www.linkedin.com/in/galvesbuddy',
   location: 'Florida',
   university: 'University of Central Florida',
   degree: 'B.S. Computer Science',
